@@ -66,7 +66,7 @@ I design and build software that solves practical problems through artificial in
 
 ### Automation
 
-n8n 
+<img src="https://skillicons.dev/icons?i=n8n" /> 
 
 ### Tools
 
