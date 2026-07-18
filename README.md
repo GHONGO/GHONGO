@@ -66,9 +66,7 @@ I design and build software that solves practical problems through artificial in
 
 ### Automation
 
-<a href="https://n8n.io">
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-</a>
+<img src="https://cdn.simpleicons.org/n8n/EA4B71" width="48" />
 
 ### Tools
 
