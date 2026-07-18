@@ -1,16 +1,102 @@
-## Hi there 👋
+<h1 align="center">Hi there 👋 I'm Griffin Hongo</h1>
 
-<!--
-**GHONGO/GHONGO** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+<b>Software Engineer building AI powered applications and scalable web systems.</b>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+I design and build software that solves practical problems through artificial intelligence, automation and modern web technologies. My work spans enterprise systems, intelligent assistants, full stack applications and digital platforms with a focus on clean architecture, performance and usability.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+<a href="https://yourportfolio.com">Portfolio</a> •
+<a href="https://linkedin.com/in/your-linkedin">LinkedIn</a> •
+<a href="mailto:williamghongo@gmail.com">Email</a>
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+- 💼 Information Systems Administrator
+- 🤖 Building AI powered applications and intelligent automation
+- 🌐 Developing scalable full stack web applications
+- 📊 Working with AI, data analytics and digital transformation
+- ☁️ Building cloud ready applications
+- 🎯 Focused on software that is reliable, maintainable and user centered
+
+---
+
+## 🚀 What I'm Working On
+
+- AI Engineering
+- Retrieval Augmented Generation
+- AI Agents
+- Intelligent Automation
+- Full Stack Development
+- Cloud Architecture
+
+---
+
+## 🛠 Tech Stack
+
+### Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=js,ts,python,mysql" />
+</p>
+
+### Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,html,css" />
+</p>
+
+### Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+### Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,supabase" />
+</p>
+
+### AI
+
+OpenAI • OpenRouter • Prompt Engineering • Vector Search • RAG
+
+### Automation
+
+n8n • REST APIs • Webhooks
+
+### Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode" />
+</p>
+
+### Cloud
+
+Railway • Vercel • Netlify • Render
+
+---
+
+## 🤝 Let's Connect
+
+🌐 **Portfolio**  
+[https://yourportfolio.com
+](https://griffin-hongo.vercel.app/)
+💼 **LinkedIn**  
+[https://www.linkedin.com/in/griffin-hongo
+](https://www.linkedin.com/in/griffin-hongo/)
+📧 **Email**  
+williamghongo@gmail.com
+
+---
+
+<p align="center">
+<i>Always building. Always learning. Always improving.</i>
+</p>
