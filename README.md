@@ -64,23 +64,15 @@ I design and build software that solves practical problems through artificial in
 <img src="https://skillicons.dev/icons?i=mongodb,postgres,supabase" />
 </p>
 
-### AI
-
-OpenAI • OpenRouter • Prompt Engineering • Vector Search • RAG
-
 ### Automation
 
-n8n • REST APIs • Webhooks
+n8n 
 
 ### Tools
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,postman,vscode" />
 </p>
-
-### Cloud
-
-Railway • Vercel • Netlify • Render
 
 ---
 
