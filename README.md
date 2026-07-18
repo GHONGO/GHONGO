@@ -81,9 +81,11 @@ I design and build software that solves practical problems through artificial in
 🌐 **Portfolio**  
 [https://yourportfolio.com
 ](https://griffin-hongo.vercel.app/)
+
 💼 **LinkedIn**  
 [https://www.linkedin.com/in/griffin-hongo
 ](https://www.linkedin.com/in/griffin-hongo/)
+
 📧 **Email**  
 williamghongo@gmail.com
 
