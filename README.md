@@ -1,96 +1,22 @@
-<h1 align="center">Hi there 👋 I'm Griffin Hongo</h1>
+# 💫 About Me:
+🔭 I'm currently working on<br>AI powered applications and intelligent automation tools<br><br>👯 I'm looking to collaborate on<br>RAG systems and AI agent projects<br><br>🙋 I'm looking for help with<br>Scaling full stack applications and cloud architecture best practices<br><br>🌱 I'm currently learning<br>Advanced AI agent design and cloud native development<br><br>💬 Ask me about<br>AI engineering, full stack development, WordPress or automation with n8n<br><br>⚡ Fun fact<br>I work as an Information Systems Administrator while building AI powered apps on the side
 
-<p align="center">
-<b>Software Engineer building AI powered applications and scalable web systems.</b>
-</p>
 
-<p align="center">
-I design and build software that solves practical problems through artificial intelligence, automation and modern web technologies. My work spans enterprise systems, intelligent assistants, full stack applications and digital platforms with a focus on clean architecture, performance and usability.
-</p>
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/griffin-hongo) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:williamghongo@gmail.com) 
 
-<p align="center">
-<a href="https://yourportfolio.com">Portfolio</a> •
-<a href="https://linkedin.com/in/your-linkedin">LinkedIn</a> •
-<a href="mailto:williamghongo@gmail.com">Email</a>
-</p>
+# 💻 Tech Stack:
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Cypress](https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=GHONGO&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=GHONGO&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=GHONGO&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
----
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=GHONGO&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-## 👨‍💻 About Me
-
-- 💼 Information Systems Administrator
-- 🤖 Building AI powered applications and intelligent automation
-- 🌐 Developing scalable full stack web applications
-- 📊 Working with AI, data analytics and digital transformation
-- ☁️ Building cloud ready applications
-- 🎯 Focused on software that is reliable, maintainable and user centered
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
-
-## 🚀 What I'm Working On
-
-- AI Engineering
-- Retrieval Augmented Generation
-- AI Agents
-- Intelligent Automation
-- Full Stack Development
-- Cloud Architecture
-
----
-
-## 🛠 Tech Stack
-
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=js,ts,python,mysql" />
-</p>
-
-### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,html,css" />
-</p>
-
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
-
-### Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,supabase" />
-</p>
-
-### Automation
-
-<img src="https://cdn.simpleicons.org/n8n/EA4B71" width="48" />
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode" />
-</p>
-
----
-
-## 🤝 Let's Connect
-
-🌐 **Portfolio**  
-[https://yourportfolio.com
-](https://griffin-hongo.vercel.app/)
-
-💼 **LinkedIn**  
-[https://www.linkedin.com/in/griffin-hongo
-](https://www.linkedin.com/in/griffin-hongo/)
-
-📧 **Email**  
-williamghongo@gmail.com
-
----
-
-<p align="center">
-<i>Always building. Always learning. Always improving.</i>
-</p>
+[![](https://komarev.com/ghpvc/?username=GHONGO&icon=0&color=0)](https://visitcount.itsvg.in)
