@@ -9,7 +9,7 @@ I design and build software that solves practical problems through artificial in
 </p>
 
 <p align="center">
-<a href="https://yourportfolio.com">Portfolio</a> •
+<a href="[https://yourportfolio.com](https://griffin-hongo.vercel.app/)">Portfolio</a> •
 <a href="https://linkedin.com/in/your-linkedin">LinkedIn</a> •
 <a href="mailto:williamghongo@gmail.com">Email</a>
 </p>
