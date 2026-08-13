@@ -9,8 +9,8 @@ I design and build software that solves practical problems through artificial in
 </p>
 
 <p align="center">
-<a href="[https://griffin-hongo.vercel.app/]">Portfolio</a> •
-<a href="www.linkedin.com/in/griffin-hongo">LinkedIn</a> •
+<a href="https://griffin-hongo.vercel.app/">Portfolio</a> •
+<a href="https://www.linkedin.com/in/griffin-hongo">LinkedIn</a> •
 <a href="mailto:williamghongo@gmail.com">Email</a>
 </p>
 
@@ -85,11 +85,10 @@ I design and build software that solves practical problems through artificial in
 ## 🤝 Let's Connect
 
 🌐 **Portfolio**  
-[https://yourportfolio.com]
+[my-portfolio](https://griffin-hongo.vercel.app/)
 
 💼 **LinkedIn**  
-[https://www.linkedin.com/in/griffin-hongo
-](https://www.linkedin.com/in/griffin-hongo/)
+[www.linkedin.com/in/griffin-hongo](https://www.linkedin.com/in/griffin-hongo)
 
 📧 **Email**  
 williamghongo@gmail.com
