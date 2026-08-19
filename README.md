@@ -32,7 +32,7 @@ I design and build software that solves practical problems through artificial in
 - AI Engineering
 - Retrieval Augmented Generation
 - AI Agents
-- Intelligent Automation
+- Intelligent Automations
 - Full Stack Development
 - Cloud Architecture
 
