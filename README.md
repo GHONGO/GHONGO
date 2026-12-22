@@ -72,8 +72,7 @@ I design and build software that solves practical problems through artificial in
 
 ### Automation
 
-<img src="https://cdn.simpleicons.org/n8n/EA4B71" width="48" />
-
+<img src="https://cdn.jsdelivr.net/npm/simple-icons@16.39.0/icons/n8n.svg" width="48" />
 ### Tools
 
 <p>
@@ -85,7 +84,7 @@ I design and build software that solves practical problems through artificial in
 ## 🤝 Let's Connect
 
 🌐 **Portfolio**  
-[my-portfolio](https://griffin-hongo.vercel.app/)
+[my-portfolio](https://griffinhongo.com/)
 
 💼 **LinkedIn**  
 [www.linkedin.com/in/griffin-hongo](https://www.linkedin.com/in/griffin-hongo)
