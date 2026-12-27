@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" width="100%" role="img" aria-label="GRIFFIN HONGO — Software Engineer // AI &amp; Full-Stack Builder">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#161b22" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff7b00" />
+      <stop offset="50%" stop-color="#ffd000" />
+      <stop offset="100%" stop-color="#ff5e00" />
+    </linearGradient>
+    <style>
+      .ascii {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        font-size: 13.5px;
+        white-space: pre;
+        letter-spacing: 0.4px;
+      }
+      .hud {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 12px;
+        fill: #8b949e;
+      }
+      .sub {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 14px;
+        fill: #c9d1d9;
+      }
+      .pulse {
+        animation: blink 1.2s steps(2, start) infinite;
+      }
+      @keyframes blink {
+        to { opacity: 0.15; }
+      }
+    </style>
+  </defs>
+
+  
+  <rect x="2" y="2" width="916" height="256" rx="12" fill="url(#bg)" stroke="#30363d" stroke-width="2" />
+  
+  <rect x="2" y="2" width="916" height="4" rx="2" fill="url(#accent)" />
+
+  
+  <text x="28" y="34" class="hud">WORLD: 1-1</text>
+  <text x="150" y="34" class="hud">PLAYER: GHONGO</text>
+  <circle cx="805" cy="30" r="4" fill="#3fb950" class="pulse" />
+  <text x="816" y="34" class="hud" fill="#3fb950">READY</text>
+
+  
+  <line x1="28" y1="48" x2="892" y2="48" stroke="#21262d" stroke-width="1" />
+
+  
+  <text x="460" y="88" text-anchor="middle" fill="#ff9e2c" class="ascii" xml:space="preserve"> ██████╗ ██████╗ ██╗███████╗███████╗██╗███╗   ██╗    ██╗  ██╗ ██████╗ ███╗   ██╗ ██████╗  ██████╗ </text>
+  <text x="460" y="106" text-anchor="middle" fill="#ffae3d" class="ascii" xml:space="preserve">██╔════╝ ██╔══██╗██║██╔════╝██╔════╝██║████╗  ██║    ██║  ██║██╔═══██╗████╗  ██║██╔════╝ ██╔═══██╗</text>
+  <text x="460" y="124" text-anchor="middle" fill="#ffc24d" class="ascii" xml:space="preserve">██║  ███╗██████╔╝██║█████╗  █████╗  ██║██╔██╗ ██║    ███████║██║   ██║██╔██╗ ██║██║  ███╗██║   ██║</text>
+  <text x="460" y="142" text-anchor="middle" fill="#e6edf3" class="ascii" xml:space="preserve">██║   ██║██╔══██╗██║██╔══╝  ██╔══╝  ██║██║╚██╗██║    ██╔══██║██║   ██║██║╚██╗██║██║   ██║██║   ██║</text>
+  <text x="460" y="160" text-anchor="middle" fill="#c9d1d9" class="ascii" xml:space="preserve">╚██████╔╝██║  ██║██║██║     ██║     ██║██║ ╚████║    ██║  ██║╚██████╔╝██║ ╚████║╚██████╔╝╚██████╔╝</text>
+  <text x="460" y="178" text-anchor="middle" fill="#8b949e" class="ascii" xml:space="preserve"> ╚═════╝ ╚═╝  ╚═╝╚═╝╚═╝     ╚═╝     ╚═╝╚═╝  ╚═══╝    ╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═══╝ ╚═════╝  ╚═════╝ </text>
+
+  
+  <text x="460" y="218" text-anchor="middle" class="sub">SOFTWARE ENGINEER // AI AGENTS &amp; SCALABLE WEB SYSTEMS</text>
+  <text x="460" y="238" text-anchor="middle" class="hud">Debugging life through code... <tspan class="pulse">_</tspan></text>
+</svg>
