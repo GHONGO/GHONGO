@@ -55,8 +55,8 @@ I design and build software that solves practical problems through artificial in
 
 ### CMS & Automation
 <p>
-<img src="https://skillicons.dev/icons?i=wordpress" alt="WordPress" />
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+<img src="https://skillicons.dev/icons?i=wordpress" alt="WordPress" height="48" />
+<img src="https://cdn.simpleicons.org/n8n/EA4B71?viewbox=auto&size=48" alt="n8n" width="48" height="48" />
 </p>
 
 ### Tools
